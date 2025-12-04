@@ -6,3 +6,6 @@ accountBalance = accountBalance + depositAmountFromUser;
 let accountBalanceMessage = "Your account balance is " + accountBalance;
 
 console.log(accountBalanceMessage);
+
+
+depositAmountFromUser = Number(depositAmountFromUser);
